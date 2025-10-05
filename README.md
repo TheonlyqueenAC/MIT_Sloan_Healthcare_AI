@@ -84,7 +84,7 @@ MIT_Sloan_Healthcare_AI/
 
 ### Course Materials
 - **Platform**: MIT Sloan Executive Education
-- **Duration**: [Add duration]
+- **Duration**: 6 weeks
 - **Format**: Online/Hybrid
 
 ### Recommended Reading
