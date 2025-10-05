@@ -148,16 +148,16 @@ Course materials are property of MIT Sloan Executive Education. Personal notes, 
 
 ---
 
-**Participant**: [Your Name]  
+**Participant**: A.C Demidont, DO 
 **Start Date**: October 2025  
-**Expected Completion**: [Add date]  
+**Expected Completion**: November 2025
 **Status**: 🚀 In Progress
 
 ## Contact
 
 For questions or collaboration opportunities related to healthcare AI:
 - GitHub: [@TheonlyqueenAC](https://github.com/TheonlyqueenAC)
-- LinkedIn: [Add your profile]
+- LinkedIn: www.linkedin.com/in/acdemidont
 
 ---
 
